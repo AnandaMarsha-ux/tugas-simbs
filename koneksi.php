@@ -1,0 +1,8 @@
+<?php
+session_start();
+$koneksi = mysqli_connect("localhost", "root", "", "simbs");
+
+if (!$koneksi) {
+    die("Koneksi database gagal: " . mysqli_connect_error());
+}
+?>
